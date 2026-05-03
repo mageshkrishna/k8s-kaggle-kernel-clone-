@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Node / React (ui-pod/frontend)
+node_modules/
+dist/
+build/
+.npm/
+
+# Databases & Local Data (Specific to this project)
+*.db
+*.sqlite3
+metadata.db
+/data/
+
+# IDE / Editor
+.vscode/
+.idea/
+.claude/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
